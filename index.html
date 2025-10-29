@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Ankush Dutta</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0f0f0f;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 80px;
+      background-color: #141414;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      background: linear-gradient(90deg, #ff7b00, #b400ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #ccc;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff7b00;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    /* ✅ Updated Profile Image */
+    .hero img {
+      width: 280px;
+      height: 280px;
+      border-radius: 25px; /* curved rectangle shape */
+      border: 4px solid #ff7b00;
+      margin-bottom: 25px;
+      box-shadow: 0 0 25px rgba(255, 123, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      object-fit: cover;
+    }
+
+    .hero img:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 40px rgba(255, 123, 0, 0.6);
+    }
+
+    .hero h2 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #ff7b00, #b400ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 750px;
+      color: #bbb;
+      font-size: 1.1rem;
+    }
+
+    .skills, .certifications, .internships, .contact {
+      padding: 80px 100px;
+      background-color: #141414;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      background: linear-gradient(90deg, #ff7b00, #b400ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .skill {
+      margin: 20px 0;
+    }
+
+    .skill-name {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .skill-bar {
+      background-color: #2a2a2a;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 15px;
+    }
+
+    .skill-fill {
+      height: 15px;
+      background: linear-gradient(90deg, #ff7b00, #b400ff);
+      border-radius: 20px;
+      width: 0;
+      transition: width 2s ease-in-out;
+    }
+
+    .projects {
+      padding: 80px 100px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .project-card {
+      background-color: #1c1c1c;
+      border-radius: 15px;
+      padding: 25px;
+      transition: transform 0.3s;
+      border: 1px solid #2a2a2a;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      border-color: #ff7b00;
+    }
+
+    .project-card h3 {
+      color: #ff7b00;
+    }
+
+    .project-card a {
+      color: #b400ff;
+      text-decoration: none;
+    }
+
+    .cert-list, .intern-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .cert-list a, .intern-list a {
+      color: #b400ff;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .cert-list a:hover, .intern-list a:hover {
+      color: #ff7b00;
+    }
+
+    .contact {
+      text-align: center;
+      background-color: #0f0f0f;
+    }
+
+    .contact a {
+      color: #ccc;
+      margin: 10px;
+      font-size: 1.8rem;
+      transition: color 0.3s, transform 0.3s;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      color: #ff7b00;
+      transform: scale(1.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #141414;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ankush Dutta</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#internships">Internships</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <img src="ankush.jpg" alt="Ankush Dutta" />
+    <h2>I'm Ankush Dutta, Frontend Developer based in India</h2>
+    <p>BTech Computer Science student with a strong foundation in programming, algorithms, and software development. Eager to apply classroom knowledge to real-world challenges through hands-on internships. Developed projects in Python, web development, and data structures, showcasing problem-solving skills and curiosity for innovation. Let’s build the future, one line of code at a time!</p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill"><div class="skill-name">Python</div><div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div></div>
+    <div class="skill"><div class="skill-name">Java</div><div class="skill-bar"><div class="skill-fill" data-width="78%"></div></div></div>
+    <div class="skill"><div class="skill-name">C/C++</div><div class="skill-bar"><div class="skill-fill" data-width="75%"></div></div></div>
+    <div class="skill"><div class="skill-name">HTML</div><div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div></div>
+    <div class="skill"><div class="skill-name">CSS</div><div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div></div>
+    <div class="skill"><div class="skill-name">JavaScript</div><div class="skill-bar"><div class="skill-fill" data-width="78%"></div></div></div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card"><h3>Margdarshini</h3><p>One stop solution for your first internship(SIH 2025 winner)</p><a href="https://ankushdutta05.github.io/MargDarshini/">🔗 View Project</a></div>
+      <div class="project-card"><h3>Resume Evaluator</h3><p>AI-based resume analyzer that scores and improves your CV.</p><a href="https://ankushdutta05.github.io/Resume-evaluator/">🔗 View Project</a></div>
+      <div class="project-card"><h3>Portfolio Website</h3><p>My personal website showcasing my projects and skills.</p><a href="#">🔗 View Project</a></div>
+      <div class="project-card"><h3>Budget Allocating App</h3><p>A responsive budgeting app to keep track of your budget.</p><a href="https://ankushdutta05.github.io/Budget-allocator/">🔗 View Project</a></div>
+      <div class="project-card"><h3>Email validator</h3><p>It checks whether an entered email address is valid in real time using basic pattern validation.</p><a href="https://ankushdutta05.github.io/Email-validator/">🔗 View Project</a></div>
+      <div class="project-card"><h3>Blog Platform</h3><p>Full-stack blog app allowing users to post and comment.</p><a href="https://ankushdutta05.github.io/week-5/">🔗 View Project</a></div>
+      <div class="project-card"><h3>Style to photo</h3><p>Using python and hugging face library to apply any style to a picture.</p><a href="https://github.com/ankushdutta05/AI-WEEK-3">🔗 View Project</a></div>
+      <div class="project-card"><h3>Speech to text</h3><p>Using python to take speech input and text output.</p><a href="https://github.com/ankushdutta05/AI-WEEK-2">🔗 View Project</a></div>
+    </div>
+  </section>
+
+  <section class="certifications" id="certifications">
+    <h2>Certifications</h2>
+    <div class="cert-list">
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Web Development Certification(Apex planet internships)</a>
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">AI & ML Certification(CODTECH internships)</a>
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Design and Analysis Of Algorithms Certification(NPTEL)</a>
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Software Engineering Certification(NPTEL)</a>
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Php & MySql Certification</a>
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Python Programming Certification</a>
+    </div>
+  </section>
+
+  <section class="internships" id="internships">
+    <h2>Internships</h2>
+    <div class="intern-list">
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Web Development Intern</a>
+      <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank">Artificial Intelligence Intern</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Let’s connect and collaborate!</p>
+    <a href="https://www.linkedin.com/in/ankush-dutta-6381a7288" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/ankushdutta05/ankushdutta05" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="mailto:duttaashimkumar25@gmail.com"><i class="fas fa-envelope"></i></a>
+  </section>
+
+  <footer>
+    <p>© 2025 Ankush Dutta | Built with ❤️from ANKUSH using HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    const skillSection = document.querySelector('.skills');
+    const skillFills = document.querySelectorAll('.skill-fill');
+
+    function animateSkills() {
+      const sectionTop = skillSection.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+
+      if (sectionTop < windowHeight - 100) {
+        skillFills.forEach(fill => {
+          fill.style.width = fill.getAttribute('data-width');
+        });
+        window.removeEventListener('scroll', animateSkills);
+      }
+    }
+
+    window.addEventListener('scroll', animateSkills);
+  </script>
+</body>
+</html>
